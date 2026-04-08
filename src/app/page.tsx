@@ -9,7 +9,7 @@ import HeroSplit from '@/components/sections/hero/HeroSplit';
 import NavbarStyleFullscreen from '@/components/navbar/NavbarStyleFullscreen/NavbarStyleFullscreen';
 import TestimonialCardThirteen from '@/components/sections/testimonial/TestimonialCardThirteen';
 import TextAbout from '@/components/sections/about/TextAbout';
-import { Clock, Percent, ShieldCheck, Star, Wrench, Quote } from "lucide-react";
+import { Clock, Percent, ShieldCheck, Star, Wrench } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -121,6 +121,7 @@ export default function LandingPage() {
       animationType="slide-up"
       textboxLayout="split-description"
       showRating={true}
+      useInvertedBackground={false}
       title="What Our Clients Say"
       description="We take pride in our work. Here is what some of our happy homeowners have to say about their experience with Legacy Gutters and Patios."
       testimonials={[
