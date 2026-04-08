@@ -123,7 +123,7 @@ export default function LandingPage() {
       showRating={true}
       useInvertedBackground={false}
       title="What Our Clients Say"
-      description="We take pride in our work. Here is what some of our happy homeowners have to say about their experience with Legacy Gutters and Patios."
+      description="We take pride in our work. Here is what some of our happy homeowners have to say about their experience with Elite Installations."
       testimonials={[
         {
           id: "1",          name: "James R.",          handle: "@james_r_home",          testimonial: "Excellent work on my patio, the team was professional and finished ahead of schedule.",          rating: 5,
