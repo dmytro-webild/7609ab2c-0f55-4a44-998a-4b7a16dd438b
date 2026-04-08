@@ -152,7 +152,7 @@ export default function LandingPage() {
       text="Ready to get started? Contact us today for a free consultation and quote on your next project."
       buttons={[
         {
-          text: "Contact Us Now",          href: "mailto:hello@eliteinstalls.com"},
+          text: "Request Your Free Estimate",          href: "mailto:hello@eliteinstalls.com"},
       ]}
     />
   </div>
