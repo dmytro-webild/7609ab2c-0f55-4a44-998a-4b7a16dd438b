@@ -36,6 +36,8 @@ export default function LandingPage() {
         { name: "Contact", id: "contact" },
       ]}
       brandName="Elite Installations"
+      logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/assets/logo.png"
+      logoAlt="Elite Installations Logo"
     />
   </div>
 
@@ -121,6 +123,8 @@ export default function LandingPage() {
       <FooterCard
       logoText="Elite Installations"
       copyrightText="© 2025 | Elite Installations"
+      logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/assets/logo.png"
+      logoAlt="Elite Installations Logo"
     />
   </div>
       </ReactLenis>
