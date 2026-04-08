@@ -111,7 +111,8 @@ export default function LandingPage() {
           id: "f3",          title: "Maintenance Services",          content: "Professional cleaning and repair services to keep your installations working perfectly."},
       ]}
       buttons={[
-        { text: "Get a Quote", href: "#contact" }
+        { text: "Get a Quote", href: "#contact" },
+        { text: "Contact Our Support", href: "#contact" }
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/photo-wood-texture-pattern_58702-13101.jpg"
       imageAlt="Gutter installation service"
