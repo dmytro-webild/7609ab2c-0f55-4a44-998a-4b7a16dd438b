@@ -49,7 +49,7 @@ export default function LandingPage() {
       background={{
         variant: "radial-gradient"}}
       title="Professional Gutter & Patio Installations"
-      description="Transform your home's exterior with high-quality, durable installations built to last. Experienced craftsmanship for your peace of mind."
+      description="Transform your home's exterior with high-quality, durable installations built to last. We proudly serve homeowners across the greater metropolitan area, providing expert craftsmanship and peace of mind for every project."
       buttons={[
         {
           text: "Get a Free Quote",          href: "#contact"},
