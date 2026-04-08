@@ -7,9 +7,9 @@ import FeatureCardTwentyOne from '@/components/sections/feature/FeatureCardTwent
 import FooterCard from '@/components/sections/footer/FooterCard';
 import HeroSplit from '@/components/sections/hero/HeroSplit';
 import NavbarStyleFullscreen from '@/components/navbar/NavbarStyleFullscreen/NavbarStyleFullscreen';
-import TestimonialCardOne from '@/components/sections/testimonial/TestimonialCardOne';
+import TestimonialCardThirteen from '@/components/sections/testimonial/TestimonialCardThirteen';
 import TextAbout from '@/components/sections/about/TextAbout';
-import { Clock, Percent, ShieldCheck, Star, Wrench } from "lucide-react";
+import { Clock, Percent, ShieldCheck, Star, Wrench, Quote } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -117,30 +117,34 @@ export default function LandingPage() {
   </div>
 
   <div id="testimonials" data-section="testimonials">
-      <TestimonialCardOne
+      <TestimonialCardThirteen
       animationType="slide-up"
       textboxLayout="split-description"
-      gridVariant="uniform-all-items-equal"
-      useInvertedBackground={false}
+      showRating={true}
+      title="What Our Clients Say"
+      description="We take pride in our work. Here is what some of our happy homeowners have to say about their experience with Legacy Gutters and Patios."
       testimonials={[
         {
-          id: "1",          name: "Sarah J.",          role: "Homeowner",          company: "Local Customer",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-experienced-carpenter-his-younger-employee_329181-15602.jpg"},
+          id: "1",          name: "James R.",          handle: "@james_r_home",          testimonial: "Excellent work on my patio, the team was professional and finished ahead of schedule.",          rating: 5,
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C5nnvvJRYNqDPWFh6nXtk2gGXu/uploaded-1775687356430-oo629tqh.png"
+        },
         {
-          id: "2",          name: "Michael B.",          role: "Homeowner",          company: "Local Customer",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/team-architects-building-site_23-2147702471.jpg"},
+          id: "2",          name: "Linda T.",          handle: "@linda_t_renovates",          testimonial: "The new seamless gutters look fantastic and have handled the heavy rain perfectly.",          rating: 5,
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C5nnvvJRYNqDPWFh6nXtk2gGXu/uploaded-1775687356431-v8647jd6.png"
+        },
         {
-          id: "3",          name: "Emily R.",          role: "Homeowner",          company: "Local Customer",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/worker-applies-glue-trowel-builder-laying-ceramic-floor-concrete-floor-using-tile-levelers-trowels-tile-mortar-floor-repair-selective-focus_166373-2133.jpg"},
+          id: "3",          name: "Mark and Susan H.",          handle: "@mark_susan_h",          testimonial: "A truly seamless experience. Professional, tidy, and great attention to detail.",          rating: 5,
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C5nnvvJRYNqDPWFh6nXtk2gGXu/uploaded-1775687356431-4y0x37q5.png"
+        },
         {
-          id: "4",          name: "David K.",          role: "Homeowner",          company: "Local Customer",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/top-view-man-looking-his-laptop_23-2148384547.jpg"},
+          id: "4",          name: "David L.",          handle: "@david_l_outdoors",          testimonial: "Quality craftsmanship. My new patio area is now our favorite part of the house.",          rating: 5,
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C5nnvvJRYNqDPWFh6nXtk2gGXu/uploaded-1775687356431-4a1dc7uk.png"
+        },
         {
-          id: "5",          name: "Amanda P.",          role: "Homeowner",          company: "Local Customer",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-entrepreneur-talking-smartphone-explaining-financial-strategy-remote-collegue-while-standing-front-office-budilngs-coworkers-having-disagreement-outdoor-concept_482257-28657.jpg"},
+          id: "5",          name: "Karen W.",          handle: "@karen_w_curb",          testimonial: "Very pleased with the entire process. High-quality materials and friendly service.",          rating: 5,
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C5nnvvJRYNqDPWFh6nXtk2gGXu/uploaded-1775687356431-vw4mtrsw.png"
+        }
       ]}
-      title="What Our Clients Say"
-      description="Trusted by hundreds of homeowners for excellence."
     />
   </div>
 
