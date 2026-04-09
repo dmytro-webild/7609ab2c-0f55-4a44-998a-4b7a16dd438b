@@ -36,7 +36,7 @@ export default function LandingPage() {
         { name: "Contact", id: "contact" },
       ]}
       brandName="Elite Installations"
-      logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/assets/logo.png"
+      logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C5nnvvJRYNqDPWFh6nXtk2gGXu/uploaded-1775751383137-d4uwbn0h.jpg"
       logoAlt="Elite Installations Logo"
     />
   </div>
@@ -123,7 +123,7 @@ export default function LandingPage() {
       <FooterCard
       logoText="Elite Installations"
       copyrightText="© 2025 | Elite Installations"
-      logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/assets/logo.png"
+      logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C5nnvvJRYNqDPWFh6nXtk2gGXu/uploaded-1775751383137-d4uwbn0h.jpg"
       logoAlt="Elite Installations Logo"
     />
   </div>
