@@ -115,7 +115,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       background={{ variant: "gradient-bars" }}
       text="Ready to get started? Contact us today for a free consultation and quote on your next project."
-      buttons={[{ text: "Request Your Free Estimate", href: "mailto:hello@eliteinstalls.com" }]}
+      buttons={[{ text: "Get My Free Estimate Now", href: "mailto:hello@eliteinstalls.com" }]}
     />
   </div>
 
